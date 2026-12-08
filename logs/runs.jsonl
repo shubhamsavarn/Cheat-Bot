@@ -27,3 +27,4 @@
 {"ts": "2026-12-04T22:06:00.142891+00:00", "account": "default", "date": "2026-12-04", "problem": "First Matching Character From Both Ends", "slug": "first-matching-character-from-both-ends", "status": "AuthFailed"}
 {"ts": "2026-12-05T21:58:02.531083+00:00", "account": "default", "date": "2026-12-05", "problem": "Resulting String After Adjacent Removals", "slug": "resulting-string-after-adjacent-removals", "status": "AuthFailed"}
 {"ts": "2026-12-06T21:59:53.324085+00:00", "account": "default", "date": "2026-12-06", "problem": "Valid Arrangement of Pairs", "slug": "valid-arrangement-of-pairs", "status": "AuthFailed"}
+{"ts": "2026-12-08T03:42:05.479659+00:00", "account": "default", "date": "2026-12-08", "problem": "Minimum Average Difference", "slug": "minimum-average-difference", "status": "AuthFailed"}
