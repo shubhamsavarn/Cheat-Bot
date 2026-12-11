@@ -30,3 +30,4 @@
 {"ts": "2026-12-08T03:42:05.479659+00:00", "account": "default", "date": "2026-12-08", "problem": "Minimum Average Difference", "slug": "minimum-average-difference", "status": "AuthFailed"}
 {"ts": "2026-12-09T00:53:46.197160+00:00", "account": "default", "date": "2026-12-09", "problem": "Match Substring After Replacement", "slug": "match-substring-after-replacement", "status": "AuthFailed"}
 {"ts": "2026-12-10T05:10:03.731836+00:00", "account": "default", "date": "2026-12-10", "problem": "Replace Elements in an Array", "slug": "replace-elements-in-an-array", "status": "AuthFailed"}
+{"ts": "2026-12-11T07:13:46.442336+00:00", "account": "default", "date": "2026-12-11", "problem": "Subsequence After One Replacement", "slug": "subsequence-after-one-replacement", "status": "AuthFailed"}
