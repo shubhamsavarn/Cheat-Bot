@@ -41,3 +41,4 @@
 {"ts": "2026-12-18T19:08:56.567472+00:00", "account": "default", "date": "2026-12-18", "problem": "Minimum Cost to Divide Array Into Subarrays", "slug": "minimum-cost-to-divide-array-into-subarrays", "status": "AuthFailed"}
 {"ts": "2026-12-19T18:40:00.379491+00:00", "account": "default", "date": "2026-12-19", "problem": "Check If String Is a Prefix of Array", "slug": "check-if-string-is-a-prefix-of-array", "status": "AuthFailed"}
 {"ts": "2026-12-20T18:42:33.606029+00:00", "account": "default", "date": "2026-12-20", "problem": "Sum of Subarray Ranges", "slug": "sum-of-subarray-ranges", "status": "AuthFailed"}
+{"ts": "2026-12-21T22:10:50.667556+00:00", "account": "default", "date": "2026-12-21", "problem": "Check if an Original String Exists Given Two Encoded Strings", "slug": "check-if-an-original-string-exists-given-two-encoded-strings", "status": "AuthFailed"}
